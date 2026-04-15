@@ -1,0 +1,23 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#101112"/>
+  <rect x="58" y="58" width="1484" height="784" rx="36" fill="#151719" stroke="rgba(255,255,255,0.08)"/>
+  <text x="112" y="148" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">Block Hash Formula</text>
+  <text x="112" y="204" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="28">A block hash is still a function, but the input is a structured block header.</text>
+  <rect x="108" y="270" width="560" height="470" rx="28" fill="#1A1D20"/>
+  <text x="148" y="330" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Block header</text>
+  <rect x="148" y="370" width="480" height="58" rx="16" fill="#202428"/>
+  <text x="180" y="407" fill="white" font-family="SF Mono, Consolas, monospace" font-size="24">Version</text>
+  <rect x="148" y="444" width="480" height="58" rx="16" fill="#202428"/>
+  <text x="180" y="481" fill="white" font-family="SF Mono, Consolas, monospace" font-size="24">Prev hash</text>
+  <rect x="148" y="518" width="480" height="58" rx="16" fill="#202428"/>
+  <text x="180" y="555" fill="white" font-family="SF Mono, Consolas, monospace" font-size="24">Merkle root</text>
+  <rect x="148" y="592" width="480" height="58" rx="16" fill="#202428"/>
+  <text x="180" y="629" fill="white" font-family="SF Mono, Consolas, monospace" font-size="24">Timestamp + nonce</text>
+  <path d="M700 506H920" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M890 490L920 506L890 522" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="920" y="412" width="576" height="188" rx="34" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-opacity="0.34"/>
+  <text x="1056" y="492" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700">hash256(header)</text>
+  <text x="1044" y="548" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="26">double SHA-256 in the Bitcoin-style explanation</text>
+  <rect x="920" y="650" width="576" height="92" rx="24" fill="#1C1F22"/>
+  <text x="954" y="708" fill="white" font-family="SF Mono, Consolas, monospace" font-size="26">00000000c8f... block hash output</text>
+</svg>

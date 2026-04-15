@@ -1,0 +1,20 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#101112"/>
+  <rect x="58" y="58" width="1484" height="784" rx="36" fill="#151719" stroke="rgba(255,255,255,0.08)"/>
+  <text x="108" y="148" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">PoW Adds Cost To Consensus</text>
+  <text x="108" y="202" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="28">Nodes compete to find a valid nonce before the block is accepted.</text>
+  <rect x="108" y="288" width="520" height="448" rx="30" fill="#1A1D20"/>
+  <text x="148" y="348" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Mining loop</text>
+  <text x="148" y="410" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">1. Build candidate block</text>
+  <text x="148" y="470" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">2. Try nonce values</text>
+  <text x="148" y="530" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">3. Check if hash matches rule</text>
+  <text x="148" y="590" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">4. First valid miner broadcasts</text>
+  <text x="148" y="650" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">5. Network verifies and accepts</text>
+  <rect x="760" y="288" width="660" height="448" rx="30" fill="#1A1D20"/>
+  <text x="804" y="348" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Why it helps</text>
+  <text x="804" y="420" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">Cheap fake identities are not enough.</text>
+  <text x="804" y="482" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">Influence comes from real work, not just names.</text>
+  <text x="804" y="544" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">Rewriting history means paying the cost again.</text>
+  <rect x="804" y="610" width="520" height="72" rx="20" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-opacity="0.34"/>
+  <text x="838" y="656" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Consensus = agreement + verification + cost</text>
+</svg>

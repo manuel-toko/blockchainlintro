@@ -1,0 +1,44 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#0D1117"/>
+  <rect x="84" y="92" width="1432" height="716" rx="36" fill="url(#panel)"/>
+  <text x="130" y="180" fill="#F5F7FA" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700">TRUST PROBLEM</text>
+  <text x="130" y="234" fill="#99A2AE" font-family="Inter, Arial, sans-serif" font-size="26">Why multi-party lifecycle records become hard to trust in one central database.</text>
+
+  <g opacity="0.95">
+    <rect x="130" y="320" width="480" height="360" rx="28" fill="#161B22" stroke="#2C3139"/>
+    <text x="170" y="378" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Centralized record</text>
+    <text x="170" y="420" fill="#95A1AE" font-family="Inter, Arial, sans-serif" font-size="22">One authority stores all product events.</text>
+    <rect x="326" y="458" width="88" height="104" rx="20" fill="#263244"/>
+    <rect x="294" y="548" width="152" height="34" rx="17" fill="#1D2734"/>
+    <circle cx="228" cy="530" r="42" fill="#2B7FFF" fill-opacity="0.16" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="512" cy="530" r="42" fill="#2B7FFF" fill-opacity="0.16" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="284" cy="620" r="42" fill="#2B7FFF" fill-opacity="0.16" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="456" cy="620" r="42" fill="#2B7FFF" fill-opacity="0.16" stroke="#3B82F6" stroke-width="2"/>
+    <path d="M245 514L325 523M494 523L512 523M290 589L330 563M451 563L440 588" stroke="#6B7280" stroke-width="4" stroke-linecap="round"/>
+    <text x="170" y="655" fill="#C9D1D9" font-family="Inter, Arial, sans-serif" font-size="22">Single point of failure</text>
+    <text x="170" y="688" fill="#C9D1D9" font-family="Inter, Arial, sans-serif" font-size="22">Low transparency for other stakeholders</text>
+  </g>
+
+  <g opacity="0.98">
+    <rect x="690" y="320" width="780" height="360" rx="28" fill="#161B22" stroke="#2C3139"/>
+    <text x="730" y="378" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Distributed trust layer</text>
+    <text x="730" y="420" fill="#95A1AE" font-family="Inter, Arial, sans-serif" font-size="22">Events stay visible across multiple participants.</text>
+    <g>
+      <circle cx="830" cy="520" r="52" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-width="2"/>
+      <circle cx="1030" cy="450" r="52" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-width="2"/>
+      <circle cx="1235" cy="520" r="52" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-width="2"/>
+      <circle cx="1030" cy="610" r="52" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-width="2"/>
+      <path d="M875 503L985 468M1075 468L1190 503M1005 567L875 537M1070 567L1190 537" stroke="#8B949E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M830 572L1030 650L1235 572L1030 382L830 572Z" stroke="#1DB954" stroke-width="3" stroke-dasharray="10 10"/>
+    </g>
+    <text x="730" y="655" fill="#C9D1D9" font-family="Inter, Arial, sans-serif" font-size="22">Shared visibility across roles</text>
+    <text x="730" y="688" fill="#C9D1D9" font-family="Inter, Arial, sans-serif" font-size="22">Higher integrity and better auditability</text>
+  </g>
+
+  <defs>
+    <linearGradient id="panel" x1="800" y1="92" x2="800" y2="808" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F141B"/>
+      <stop offset="1" stop-color="#0C1016"/>
+    </linearGradient>
+  </defs>
+</svg>

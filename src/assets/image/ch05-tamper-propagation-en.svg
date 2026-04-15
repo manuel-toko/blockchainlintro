@@ -1,0 +1,34 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#101112"/>
+  <rect x="58" y="58" width="1484" height="784" rx="36" fill="#151719" stroke="rgba(255,255,255,0.08)"/>
+  <text x="108" y="148" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">Tampering Propagates Forward</text>
+  <text x="108" y="202" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="28">Changing one old record changes its hash and breaks later links.</text>
+  <g transform="translate(120 320)">
+    <rect width="220" height="180" rx="24" fill="#1A1D20"/>
+    <text x="28" y="52" fill="white" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Block A</text>
+    <text x="28" y="108" fill="#D4FFE2" font-family="SF Mono, Consolas, monospace" font-size="20">hash = H(A)</text>
+  </g>
+  <g transform="translate(420 320)">
+    <rect width="220" height="180" rx="24" fill="#3C161A" stroke="#FB7185" stroke-opacity="0.45"/>
+    <text x="28" y="52" fill="white" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Block B</text>
+    <text x="28" y="92" fill="#FFD2D9" font-family="Inter, Arial, sans-serif" font-size="20">data changed</text>
+    <text x="28" y="136" fill="#FFD2D9" font-family="SF Mono, Consolas, monospace" font-size="20">hash = H(B')</text>
+  </g>
+  <g transform="translate(720 320)">
+    <rect width="220" height="180" rx="24" fill="#1A1D20"/>
+    <text x="28" y="52" fill="white" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Block C</text>
+    <text x="28" y="98" fill="#A7ABB2" font-family="SF Mono, Consolas, monospace" font-size="20">prev = H(B)</text>
+    <text x="28" y="138" fill="#FB7185" font-family="Inter, Arial, sans-serif" font-size="22">link mismatch</text>
+  </g>
+  <g transform="translate(1020 320)">
+    <rect width="220" height="180" rx="24" fill="#1A1D20"/>
+    <text x="28" y="52" fill="white" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Block D</text>
+    <text x="28" y="98" fill="#A7ABB2" font-family="SF Mono, Consolas, monospace" font-size="20">prev = H(C)</text>
+    <text x="28" y="138" fill="#FB7185" font-family="Inter, Arial, sans-serif" font-size="22">trust also breaks</text>
+  </g>
+  <path d="M340 410H420M640 410H720M940 410H1020" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M390 392L420 410L390 428M690 392L720 410L690 428M990 392L1020 410L990 428" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1275" y="420" fill="#FB7185" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700">X</text>
+  <text x="108" y="680" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Teaching point</text>
+  <text x="108" y="734" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">The chain does not hide tampering. It makes tampering spread into later verification.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#101112"/>
+  <rect x="58" y="58" width="1484" height="784" rx="36" fill="#151719" stroke="rgba(255,255,255,0.08)"/>
+  <text x="110" y="148" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">Private Key, Public Key, Signature</text>
+  <text x="110" y="204" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="28">Ownership is proven by signing with the private key and verifying with the public key.</text>
+  <rect x="110" y="292" width="380" height="266" rx="28" fill="#1A1D20"/>
+  <text x="150" y="356" fill="#FB7185" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Private key</text>
+  <text x="150" y="420" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Secret control credential</text>
+  <text x="150" y="474" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Used to sign messages</text>
+  <rect x="610" y="292" width="380" height="266" rx="28" fill="#1A1D20"/>
+  <text x="650" y="356" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Public key</text>
+  <text x="650" y="420" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Open verification identity</text>
+  <text x="650" y="474" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Shared with the network</text>
+  <rect x="1110" y="292" width="380" height="266" rx="28" fill="#1A1D20"/>
+  <text x="1150" y="356" fill="#6EE7A4" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Signature</text>
+  <text x="1150" y="420" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Proof of authorization</text>
+  <text x="1150" y="474" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Accepted only if verification passes</text>
+  <path d="M490 426H610M990 426H1110" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M580 410L610 426L580 442M1080 410L1110 426L1080 442" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="110" y="646" width="1380" height="114" rx="24" fill="#171A1D"/>
+  <text x="150" y="716" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">Teaching shortcut: public key = identity, private key = control, signature = proof of ownership.</text>
+</svg>

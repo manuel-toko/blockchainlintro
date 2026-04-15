@@ -1,0 +1,21 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#101112"/>
+  <rect x="58" y="58" width="1484" height="784" rx="36" fill="#151719" stroke="rgba(255,255,255,0.08)"/>
+  <text x="108" y="148" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">Governance Needs Rules And Identity</text>
+  <text x="108" y="204" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="28">FSM transitions, SBT credentials, and audit review work together.</text>
+  <rect x="108" y="304" width="420" height="424" rx="28" fill="#1A1D20"/>
+  <text x="150" y="366" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">FSM</text>
+  <text x="150" y="432" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Manufactured -> Active</text>
+  <text x="150" y="492" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Active -> Maintenance</text>
+  <text x="150" y="552" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Maintenance -> EndOfLife</text>
+  <rect x="590" y="304" width="420" height="424" rx="28" fill="#1A1D20"/>
+  <text x="632" y="366" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">SBT credentials</text>
+  <text x="632" y="432" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Manufacturer SBT</text>
+  <text x="632" y="492" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Repair operator SBT</text>
+  <text x="632" y="552" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Recycler SBT</text>
+  <rect x="1072" y="304" width="420" height="424" rx="28" fill="#1A1D20"/>
+  <text x="1114" y="366" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Audit review</text>
+  <text x="1114" y="432" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Check anomalies</text>
+  <text x="1114" y="492" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Update trust score</text>
+  <text x="1114" y="552" fill="white" font-family="Inter, Arial, sans-serif" font-size="28">Flag abnormal transitions</text>
+</svg>

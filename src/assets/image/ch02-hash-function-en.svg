@@ -1,0 +1,23 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="48" fill="#101112"/>
+  <rect x="58" y="58" width="1484" height="784" rx="36" fill="#151719" stroke="rgba(255,255,255,0.08)"/>
+  <text x="110" y="152" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">Hash Is A Function</text>
+  <text x="110" y="206" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="28">A hash function turns any input into a fixed-length digest.</text>
+  <rect x="110" y="276" width="430" height="144" rx="24" fill="#1B1E21"/>
+  <text x="146" y="332" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="24">Input x</text>
+  <text x="146" y="386" fill="white" font-family="SF Mono, Consolas, monospace" font-size="34">x = "battery-001"</text>
+  <rect x="610" y="278" width="380" height="140" rx="70" fill="#1DB954" fill-opacity="0.12" stroke="#1DB954" stroke-opacity="0.34"/>
+  <text x="710" y="363" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700">H(x)</text>
+  <path d="M540 348H610" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M990 348H1060" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M588 332L610 348L588 364" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1038 332L1060 348L1038 364" stroke="#C2C7CE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1060" y="276" width="430" height="144" rx="24" fill="#1B1E21"/>
+  <text x="1096" y="332" fill="#A7ABB2" font-family="Inter, Arial, sans-serif" font-size="24">Digest h</text>
+  <text x="1096" y="386" fill="white" font-family="SF Mono, Consolas, monospace" font-size="28">h = SHA-256(x)</text>
+  <rect x="110" y="504" width="1380" height="250" rx="28" fill="#171A1D"/>
+  <text x="150" y="566" fill="#D4FFE2" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Key ideas</text>
+  <text x="150" y="626" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">1. Same input - same digest</text>
+  <text x="150" y="676" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">2. Small input change - very different digest</text>
+  <text x="150" y="726" fill="white" font-family="Inter, Arial, sans-serif" font-size="30">3. The digest is short, but it represents the original data</text>
+</svg>

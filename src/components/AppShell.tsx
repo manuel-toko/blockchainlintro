@@ -95,6 +95,41 @@ export function AppShell({
 
       <div className="relative z-10 min-h-screen px-3 py-3 sm:px-5 sm:py-5 xl:px-8 xl:py-6">
         {!presentationMode ? (
+          <div
+            className={[
+              'fixed inset-0 z-30 xl:hidden transition duration-300',
+              sidebarCompact ? 'pointer-events-none opacity-0' : 'pointer-events-auto opacity-100',
+            ].join(' ')}
+          >
+            <button
+              type="button"
+              aria-label="Close navigation"
+              onClick={onToggleSidebarCompact}
+              className="absolute inset-0 bg-black/55 backdrop-blur-[4px]"
+            />
+            <aside className="absolute inset-y-3 left-3 w-[min(23rem,calc(100vw-1.5rem))] min-h-0 overflow-hidden rounded-[1.7rem] bg-[linear-gradient(180deg,rgba(26,26,26,0.5),rgba(10,10,10,0.72))] px-3 py-4 text-slate-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_28px_80px_-56px_rgba(0,0,0,0.72)] backdrop-blur-[18px]">
+              <div className="mb-4 flex items-center justify-between gap-3">
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-slate-500">
+                    {copy.navLabel}
+                  </p>
+                  <p className="mt-2 text-[1rem] font-semibold text-white/90">{copy.railLabel}</p>
+                </div>
+                <button
+                  type="button"
+                  onClick={onToggleSidebarCompact}
+                  className="glass-button flex h-11 w-11 items-center justify-center rounded-full text-slate-200"
+                  aria-label={copy.sidebarRail}
+                >
+                  <MenuIcon />
+                </button>
+              </div>
+              {sidebar}
+            </aside>
+          </div>
+        ) : null}
+
+        {!presentationMode ? (
           <aside
             className={[
               'panel-fade fixed bottom-6 left-6 top-6 z-20 hidden min-h-0 flex-col overflow-hidden rounded-[1.8rem] bg-[linear-gradient(180deg,rgba(26,26,26,0.34),rgba(10,10,10,0.48))] px-3 py-4 text-slate-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_28px_80px_-56px_rgba(0,0,0,0.7)] backdrop-blur-[16px] xl:flex',
@@ -127,7 +162,7 @@ export function AppShell({
 
         <div
           className={[
-            'mx-auto flex min-h-[calc(100vh-1.5rem)] flex-col',
+            'mx-auto flex min-h-[calc(100vh-1.5rem)] min-w-0 flex-col',
             presentationMode
                 ? 'max-w-[1480px]'
                 : sidebarCompact
@@ -135,9 +170,9 @@ export function AppShell({
                 : 'max-w-[1680px] xl:ml-[320px] xl:max-w-none',
           ].join(' ')}
         >
-          <div className="panel-fade relative flex flex-1 flex-col overflow-hidden rounded-[2rem] bg-[linear-gradient(180deg,rgba(18,18,18,0.34),rgba(10,10,10,0.5))] shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_36px_110px_-72px_rgba(0,0,0,0.78)] backdrop-blur-[18px]">
+          <div className="panel-fade relative flex min-w-0 flex-1 flex-col overflow-hidden rounded-[1.6rem] bg-[linear-gradient(180deg,rgba(18,18,18,0.34),rgba(10,10,10,0.5))] shadow-[inset_0_1px_0_rgba(255,255,255,0.05),0_36px_110px_-72px_rgba(0,0,0,0.78)] backdrop-blur-[18px] sm:rounded-[2rem]">
             <header className="relative px-1 pb-4 pt-1 sm:px-2 sm:pb-5">
-              <div className="relative flex min-h-[82px] items-center justify-between rounded-[1.6rem] bg-[linear-gradient(180deg,rgba(30,30,30,0.28),rgba(16,16,16,0.44))] px-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-[18px] sm:px-7">
+              <div className="relative flex min-h-[84px] flex-wrap items-center justify-between gap-4 rounded-[1.4rem] bg-[linear-gradient(180deg,rgba(30,30,30,0.28),rgba(16,16,16,0.44))] px-4 py-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-[18px] sm:min-h-[82px] sm:flex-nowrap sm:px-7 sm:py-0">
                 <div className="pointer-events-none absolute inset-x-4 bottom-1.5 h-[3px] rounded-full bg-white/8 sm:inset-x-6">
                   <div
                     className="absolute inset-y-0 left-0 rounded-full bg-[linear-gradient(90deg,rgba(29,185,84,0.98),rgba(29,185,84,0.72))] shadow-[0_0_20px_rgba(29,185,84,0.34)] transition-all duration-500 ease-out"
@@ -149,7 +184,7 @@ export function AppShell({
                   />
                 </div>
 
-                <div className="flex min-w-0 items-center gap-3 sm:gap-5">
+                <div className="flex min-w-0 flex-1 items-center gap-3 sm:gap-5">
                   {presentationMode ? null : (
                     <button
                       type="button"
@@ -161,20 +196,20 @@ export function AppShell({
                     </button>
                   )}
                   <div className="min-w-0">
-                    <p className="truncate text-[12px] font-semibold uppercase tracking-[0.28em] text-white/92 sm:text-[13px]">
+                    <p className="truncate text-[11px] font-semibold uppercase tracking-[0.22em] text-white/92 sm:text-[13px] sm:tracking-[0.28em]">
                       BLOCKCHAIN + DPP TEACHING SYSTEM
                     </p>
-                    <p className="mt-2 text-[13px] font-medium tracking-[0.04em] text-[#B8B8BE] sm:text-[14px]">
+                    <p className="mt-2 truncate pr-2 text-[12px] font-medium tracking-[0.03em] text-[#B8B8BE] sm:text-[14px]">
                       {progressLabel}
                     </p>
                   </div>
                 </div>
 
-                <div className="pointer-events-none absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 sm:block">
+                <div className="pointer-events-none absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 md:block">
                   <p className="text-[14px] font-semibold tracking-[0.28em] text-white/82">{chapterCounter}</p>
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="ml-auto flex shrink-0 items-center gap-2">
                   <IconButton active={showNotes} label={showNotes ? copy.notesOn : copy.notesOff} onClick={onToggleNotes}>
                     <InfoIcon />
                   </IconButton>
@@ -200,7 +235,7 @@ export function AppShell({
                 'relative flex-1',
                 presentationMode
                   ? 'px-2 py-2 sm:px-4 sm:py-4'
-                  : 'px-2 py-2 sm:px-4 sm:py-4 lg:px-5 lg:py-5',
+                  : 'px-1.5 py-2 sm:px-4 sm:py-4 lg:px-5 lg:py-5',
               ].join(' ')}
             >
               <div className="relative z-0 h-full">{children}</div>

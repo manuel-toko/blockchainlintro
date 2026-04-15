@@ -46,20 +46,20 @@ export function ChapterBridgeVisual({ chapter, locale = 'en' }: ChapterBridgeVis
         <figure
           className={[
             'relative overflow-hidden rounded-[1.6rem] bg-[rgba(9,10,11,0.48)] backdrop-blur-[6px]',
-            'min-h-[21rem] sm:min-h-[23rem]',
+            'min-h-[15rem] sm:min-h-[23rem]',
           ].join(' ')}
         >
           {image?.src ? (
             <button
               type="button"
               onClick={() => setExpanded(true)}
-              className="group relative flex min-h-[21rem] w-full items-center justify-center bg-[rgba(10,11,12,0.38)] px-6 py-6 text-left transition duration-300 hover:bg-[rgba(10,11,12,0.28)] sm:min-h-[23rem] sm:px-8 sm:py-8"
+              className="group relative flex min-h-[15rem] w-full items-center justify-center bg-[rgba(10,11,12,0.38)] px-4 py-4 text-left transition duration-300 hover:bg-[rgba(10,11,12,0.28)] sm:min-h-[23rem] sm:px-8 sm:py-8"
               aria-label={copy.expand}
             >
               <img
                 src={image.src}
                 alt={image.alt}
-                className="block max-h-[26rem] w-full object-contain transition duration-300 group-hover:scale-[1.018] group-hover:brightness-[1.08] sm:max-h-[30rem]"
+                className="block max-h-[16rem] w-full object-contain transition duration-300 group-hover:scale-[1.018] group-hover:brightness-[1.08] sm:max-h-[30rem]"
                 style={{
                   objectPosition: image.objectPosition ?? 'center center',
                   filter:

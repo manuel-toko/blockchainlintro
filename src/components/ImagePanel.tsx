@@ -56,6 +56,7 @@ export function ImagePanel({
   const label = priorityLabel ?? (locale === 'ja' ? image.labelJa ?? image.label : image.label)
   const isDiagram = image.tone === 'diagram'
   const imageHeight = image.imageHeight ?? 280
+  const responsiveHeight = `clamp(220px, 46vw, ${imageHeight}px)`
 
   if (failed || !image.src) {
     return (
@@ -95,7 +96,7 @@ export function ImagePanel({
               ].join(' ')}
               style={{
                 objectPosition: image.objectPosition,
-                height: `${imageHeight}px`,
+                height: responsiveHeight,
                 filter: isDiagram
                   ? 'brightness(0.94) saturate(0.9) contrast(1.06)'
                   : 'brightness(0.98) saturate(0.96) contrast(1.02)',
@@ -109,14 +110,14 @@ export function ImagePanel({
                   : 'bg-[linear-gradient(180deg,rgba(4,6,8,0.01),rgba(4,6,8,0.08)_46%,rgba(4,6,8,0.5))]',
               ].join(' ')}
             />
-            <div className="pointer-events-none absolute right-4 top-4 rounded-full border border-white/10 bg-black/45 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-100 opacity-0 transition duration-300 group-hover:opacity-100">
+            <div className="pointer-events-none absolute right-3 top-3 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-100 opacity-0 transition duration-300 group-hover:opacity-100 sm:right-4 sm:top-4 sm:px-3 sm:text-[11px] sm:tracking-[0.16em]">
               {copy.expand}
             </div>
-            <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+            <div className="absolute inset-x-0 bottom-0 p-4 sm:p-8">
               <span className="chip inline-flex rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#c8ffd9]">
                 {label}
               </span>
-              <p className="mt-3 max-w-2xl text-[1.02rem] leading-8 text-slate-100">{caption}</p>
+              <p className="mt-2 max-w-2xl text-[0.96rem] leading-7 text-slate-100 sm:mt-3 sm:text-[1.02rem] sm:leading-8">{caption}</p>
             </div>
           </button>
         </div>

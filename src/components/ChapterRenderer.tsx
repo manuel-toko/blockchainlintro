@@ -98,7 +98,7 @@ export function ChapterRenderer({
     typeof renderedContent === 'function' ? createElement(renderedContent, { locale }) : renderedContent ?? null
 
   return (
-    <section className="flex h-full flex-col gap-8">
+    <section className="flex h-full min-w-0 flex-col gap-6 sm:gap-8">
       {isIntroLayout ? (
         <>
           {interactiveNode ? <div className="panel-fade flex-1">{interactiveNode}</div> : null}
@@ -126,26 +126,26 @@ export function ChapterRenderer({
         </>
       ) : (
         <>
-          <div className="panel-fade px-2 py-4 sm:px-4 sm:py-6">
+          <div className="panel-fade px-2 py-3 sm:px-4 sm:py-6">
             <ChapterHeader
               title={title}
               summary={summary ?? copy.intro}
               presentationMode={presentationMode}
             />
 
-            <div className="mt-10 space-y-5">
+            <div className="mt-8 space-y-5 sm:mt-10">
               <div className="px-1 py-3 sm:px-2">
                 <p className="text-[12px] font-semibold uppercase tracking-[0.32em] text-slate-500">
                   {copy.bulletsHeading}
                 </p>
-                <ul className="mt-5 space-y-5 text-base sm:text-[1.08rem]">
+                  <ul className="mt-5 space-y-4 text-base sm:space-y-5 sm:text-[1.08rem]">
                   {bullets.map((bullet, index) => (
-                    <li key={bullet} className="flex gap-4 text-slate-100">
+                    <li key={bullet} className="flex gap-3 sm:gap-4 text-slate-100">
                       <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-[#1DB954] shadow-[0_0_10px_rgba(29,185,84,0.4)]" />
                       <span className="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#1DB954]/20 text-xs font-semibold text-[#c8ffd9]">
                         {String(index + 1).padStart(2, '0')}
                       </span>
-                      <span className="max-w-4xl leading-8 text-slate-100/94">{bullet}</span>
+                      <span className="min-w-0 max-w-4xl leading-8 text-slate-100/94">{bullet}</span>
                     </li>
                   ))}
                 </ul>
@@ -244,12 +244,12 @@ export function ChapterRenderer({
 
       <div className="soft-divider mt-auto flex flex-col gap-3 border-t px-2 pt-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[1.02rem] leading-7 text-slate-500">{copy.footer}</p>
-        <div className="flex gap-3">
+        <div className="flex flex-col gap-3 sm:flex-row">
           <button
             type="button"
             onClick={onPrevious}
             disabled={!hasPrevious}
-            className="glass-button rounded-full px-5 py-3 text-[1rem] font-semibold text-slate-100"
+            className="glass-button w-full rounded-full px-5 py-3 text-[1rem] font-semibold text-slate-100 sm:w-auto"
           >
             {copy.previous}
           </button>
@@ -257,7 +257,7 @@ export function ChapterRenderer({
             type="button"
             onClick={onNext}
             disabled={!hasNext}
-            className="glass-button glass-button-primary rounded-full px-5 py-3 text-[1rem] font-semibold text-white"
+            className="glass-button glass-button-primary w-full rounded-full px-5 py-3 text-[1rem] font-semibold text-white sm:w-auto"
           >
             {copy.next}
           </button>
